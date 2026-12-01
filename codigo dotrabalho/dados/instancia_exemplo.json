@@ -1,0 +1,73 @@
+﻿{
+  "deposito": {
+    "x": 0,
+    "y": 0,
+    "deposito_id": 0
+  },
+  "clientes": [
+    {
+      "customer_id": 1,
+      "x": 2,
+      "y": 0,
+      "demand": 1,
+      "service_time": 0,
+      "ready_time": 3,
+      "due_time": 5
+    },
+    {
+      "customer_id": 2,
+      "x": 4,
+      "y": 0,
+      "demand": 1,
+      "service_time": 0,
+      "ready_time": 6,
+      "due_time": 8
+    },
+    {
+      "customer_id": 3,
+      "x": 0,
+      "y": 3,
+      "demand": 1,
+      "service_time": 0,
+      "ready_time": 4,
+      "due_time": 6
+    },
+    {
+      "customer_id": 4,
+      "x": 5,
+      "y": 2,
+      "demand": 1,
+      "service_time": 0,
+      "ready_time": 8,
+      "due_time": 10
+    },
+    {
+      "customer_id": 5,
+      "x": 1,
+      "y": 5,
+      "demand": 1,
+      "service_time": 0,
+      "ready_time": 7,
+      "due_time": 9
+    }
+  ],
+  "veiculos": [
+    {
+      "veiculo_id": 1,
+      "tipo": "convencional",
+      "capacidade": 3,
+      "custo_fixo": 2,
+      "custo_por_distancia": 1.2
+    },
+    {
+      "veiculo_id": 2,
+      "tipo": "eletrico",
+      "capacidade": 5,
+      "custo_fixo": 12,
+      "custo_por_distancia": 0.35,
+      "autonomia_maxima": 20
+    }
+  ],
+  "penalidade_espera_por_unidade": 0.5,
+  "penalidade_atraso_por_unidade": 5.0
+}

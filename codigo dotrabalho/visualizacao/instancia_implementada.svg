@@ -1,0 +1,317 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="760"
+     viewBox="0 0 1200 760"
+     role="img">
+
+<title>Instância implementada do problema de roteamento</title>
+<desc>Representação do depósito, cinco clientes, frota mista e restrições da instância.</desc>
+
+<rect width="1200" height="760" fill="#ffffff"/>
+
+<!-- TÍTULO -->
+<text x="600" y="42" text-anchor="middle"
+      font-family="sans-serif" font-size="25"
+      font-weight="bold" fill="#0f172a">
+  Instância implementada
+</text>
+
+<text x="600" y="69" text-anchor="middle"
+      font-family="sans-serif" font-size="14"
+      fill="#475569">
+  Depósito, clientes, frota mista e restrições reais do código
+</text>
+
+<!-- ÁREA DO GRAFO -->
+<rect x="30" y="95" width="790" height="555"
+      rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+
+<!-- CONEXÕES -->
+<g stroke="#cbd5e1" stroke-width="2" opacity="0.9">
+  <line x1="120" y1="555" x2="370" y2="555"/>
+  <line x1="120" y1="555" x2="620" y2="555"/>
+  <line x1="120" y1="555" x2="120" y2="310"/>
+  <line x1="120" y1="555" x2="740" y2="390"/>
+  <line x1="120" y1="555" x2="250" y2="175"/>
+
+  <line x1="370" y1="555" x2="620" y2="555"/>
+  <line x1="370" y1="555" x2="120" y2="310"/>
+  <line x1="370" y1="555" x2="740" y2="390"/>
+  <line x1="370" y1="555" x2="250" y2="175"/>
+
+  <line x1="620" y1="555" x2="120" y2="310"/>
+  <line x1="620" y1="555" x2="740" y2="390"/>
+  <line x1="620" y1="555" x2="250" y2="175"/>
+
+  <line x1="120" y1="310" x2="740" y2="390"/>
+  <line x1="120" y1="310" x2="250" y2="175"/>
+
+  <line x1="740" y1="390" x2="250" y2="175"/>
+</g>
+
+<!-- DEPÓSITO -->
+<circle cx="120" cy="555" r="34"
+        fill="#facc15" stroke="#111827" stroke-width="3"/>
+
+<text x="120" y="563" text-anchor="middle"
+      font-family="sans-serif" font-size="22"
+      font-weight="bold" fill="#111827">0</text>
+
+<text x="120" y="607" text-anchor="middle"
+      font-family="sans-serif" font-size="16"
+      font-weight="bold" fill="#111827">Depósito</text>
+
+<text x="120" y="628" text-anchor="middle"
+      font-family="sans-serif" font-size="13"
+      fill="#475569">(0, 0)</text>
+
+<!-- CLIENTE 1 -->
+<circle cx="370" cy="555" r="30"
+        fill="#38bdf8" stroke="#111827" stroke-width="3"/>
+
+<text x="370" y="563" text-anchor="middle"
+      font-family="sans-serif" font-size="21"
+      font-weight="bold" fill="#ffffff">1</text>
+
+<text x="370" y="510" text-anchor="middle"
+      font-family="sans-serif" font-size="14"
+      font-weight="bold" fill="#111827">d₁ = 1</text>
+
+<text x="370" y="530" text-anchor="middle"
+      font-family="sans-serif" font-size="13"
+      fill="#334155">[3, 5] serviço 0</text>
+
+<text x="370" y="495" text-anchor="middle"
+      font-family="sans-serif" font-size="12"
+      fill="#64748b">(2, 0)</text>
+
+<!-- CLIENTE 2 -->
+<circle cx="620" cy="555" r="30"
+        fill="#38bdf8" stroke="#111827" stroke-width="3"/>
+
+<text x="620" y="563" text-anchor="middle"
+      font-family="sans-serif" font-size="21"
+      font-weight="bold" fill="#ffffff">2</text>
+
+<text x="620" y="510" text-anchor="middle"
+      font-family="sans-serif" font-size="14"
+      font-weight="bold" fill="#111827">d₂ = 1</text>
+
+<text x="620" y="530" text-anchor="middle"
+      font-family="sans-serif" font-size="13"
+      fill="#334155">[6, 8] serviço 0</text>
+
+<text x="620" y="495" text-anchor="middle"
+      font-family="sans-serif" font-size="12"
+      fill="#64748b">(4, 0)</text>
+
+<!-- CLIENTE 3 -->
+<circle cx="120" cy="310" r="30"
+        fill="#38bdf8" stroke="#111827" stroke-width="3"/>
+
+<text x="120" y="318" text-anchor="middle"
+      font-family="sans-serif" font-size="21"
+      font-weight="bold" fill="#ffffff">3</text>
+
+<text x="120" y="265" text-anchor="middle"
+      font-family="sans-serif" font-size="14"
+      font-weight="bold" fill="#111827">d₃ = 1</text>
+
+<text x="120" y="285" text-anchor="middle"
+      font-family="sans-serif" font-size="13"
+      fill="#334155">[4, 6] serviço 0</text>
+
+<text x="120" y="250" text-anchor="middle"
+      font-family="sans-serif" font-size="12"
+      fill="#64748b">(0, 3)</text>
+
+<!-- CLIENTE 4 -->
+<circle cx="740" cy="390" r="30"
+        fill="#38bdf8" stroke="#111827" stroke-width="3"/>
+
+<text x="740" y="398" text-anchor="middle"
+      font-family="sans-serif" font-size="21"
+      font-weight="bold" fill="#ffffff">4</text>
+
+<text x="740" y="345" text-anchor="middle"
+      font-family="sans-serif" font-size="14"
+      font-weight="bold" fill="#111827">d₄ = 1</text>
+
+<text x="740" y="365" text-anchor="middle"
+      font-family="sans-serif" font-size="13"
+      fill="#334155">[8, 10] serviço 0</text>
+
+<text x="740" y="330" text-anchor="middle"
+      font-family="sans-serif" font-size="12"
+      fill="#64748b">(5, 2)</text>
+
+<!-- CLIENTE 5 -->
+<circle cx="250" cy="175" r="30"
+        fill="#38bdf8" stroke="#111827" stroke-width="3"/>
+
+<text x="250" y="183" text-anchor="middle"
+      font-family="sans-serif" font-size="21"
+      font-weight="bold" fill="#ffffff">5</text>
+
+<text x="250" y="125" text-anchor="middle"
+      font-family="sans-serif" font-size="14"
+      font-weight="bold" fill="#111827">d₅ = 1</text>
+
+<text x="250" y="145" text-anchor="middle"
+      font-family="sans-serif" font-size="13"
+      fill="#334155">[7, 9] serviço 0</text>
+
+<text x="250" y="215" text-anchor="middle"
+      font-family="sans-serif" font-size="12"
+      fill="#64748b">(1, 5)</text>
+
+<!-- PAINEL LATERAL -->
+<rect x="845" y="95" width="325" height="555"
+      rx="14" fill="#f8fafc" stroke="#cbd5e1"/>
+
+<text x="870" y="133"
+      font-family="sans-serif" font-size="19"
+      font-weight="bold" fill="#0f172a">
+  Dados da instância
+</text>
+
+<line x1="870" y1="147" x2="1145" y2="147"
+      stroke="#cbd5e1"/>
+
+<text x="870" y="180" font-family="sans-serif"
+      font-size="14" fill="#334155">
+  G = (N, A), N = {0, ..., 5}
+</text>
+
+<text x="870" y="207" font-family="sans-serif"
+      font-size="14" fill="#334155">
+  K = {1, ..., 2} veículos
+</text>
+
+<text x="870" y="234" font-family="sans-serif"
+      font-size="14" fill="#334155">
+  Espera = 0.5/u
+</text>
+
+<text x="870" y="261" font-family="sans-serif"
+      font-size="14" fill="#334155">
+  Atraso = 5/u
+</text>
+
+<!-- VEÍCULO CONVENCIONAL -->
+<rect x="865" y="285" width="285" height="125"
+      rx="10" fill="#ffffff" stroke="#94a3b8"/>
+
+<rect x="865" y="285" width="7" height="125"
+      rx="3" fill="#64748b"/>
+
+<text x="885" y="314"
+      font-family="sans-serif" font-size="16"
+      font-weight="bold" fill="#0f172a">
+  K = 1 — Convencional
+</text>
+
+<text x="885" y="344" font-family="sans-serif"
+      font-size="13" fill="#334155">
+  Capacidade: Q = 3
+</text>
+
+<text x="885" y="369" font-family="sans-serif"
+      font-size="13" fill="#334155">
+  Custo fixo: 2
+</text>
+
+<text x="885" y="394" font-family="sans-serif"
+      font-size="13" fill="#334155">
+  Custo/d: 1.2
+</text>
+
+<text x="1020" y="394" font-family="sans-serif"
+      font-size="12" fill="#64748b">
+  Autonomia ilimitada
+</text>
+
+<!-- VEÍCULO ELÉTRICO -->
+<rect x="865" y="425" width="285" height="125"
+      rx="10" fill="#ffffff" stroke="#94a3b8"/>
+
+<rect x="865" y="425" width="7" height="125"
+      rx="3" fill="#0ea5e9"/>
+
+<text x="885" y="454"
+      font-family="sans-serif" font-size="16"
+      font-weight="bold" fill="#0f172a">
+  K = 2 — Elétrico
+</text>
+
+<text x="885" y="484" font-family="sans-serif"
+      font-size="13" fill="#334155">
+  Capacidade: Q = 5
+</text>
+
+<text x="885" y="509" font-family="sans-serif"
+      font-size="13" fill="#334155">
+  Custo fixo: 12
+</text>
+
+<text x="885" y="534" font-family="sans-serif"
+      font-size="13" fill="#334155">
+  Custo/d: 0.35
+</text>
+
+<text x="1020" y="534" font-family="sans-serif"
+      font-size="12" fill="#64748b">
+  Autonomia: 20
+</text>
+
+<!-- ESTAÇÃO DE RECARGA -->
+<rect x="865" y="565" width="285" height="65"
+      rx="10" fill="#fff7ed" stroke="#fb923c"/>
+
+<text x="885" y="591"
+      font-family="sans-serif" font-size="14"
+      font-weight="bold" fill="#9a3412">
+  Estação de recarga
+</text>
+
+<text x="885" y="614"
+      font-family="sans-serif" font-size="13"
+      fill="#9a3412">
+  Não implementada no código
+</text>
+
+<!-- LEGENDA -->
+<line x1="50" y1="700" x2="105" y2="700"
+      stroke="#cbd5e1" stroke-width="3"/>
+
+<text x="115" y="706"
+      font-family="sans-serif" font-size="14"
+      fill="#334155">
+  Arcos possíveis
+</text>
+
+<circle cx="270" cy="700" r="12"
+        fill="#facc15" stroke="#111827" stroke-width="2"/>
+
+<text x="290" y="706"
+      font-family="sans-serif" font-size="14"
+      fill="#334155">
+  Depósito
+</text>
+
+<circle cx="405" cy="700" r="12"
+        fill="#38bdf8" stroke="#111827" stroke-width="2"/>
+
+<text x="425" y="706"
+      font-family="sans-serif" font-size="14"
+      fill="#334155">
+  Clientes
+</text>
+
+<text x="600" y="706"
+      font-family="sans-serif" font-size="14"
+      fill="#475569">
+  Tempo de deslocamento = distância euclidiana
+</text>
+
+</svg>
